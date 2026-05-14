@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pattern — Support</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a1a; line-height: 1.7; background: #fff; }
+        .header { background: #0F1729; color: #fff; padding: 40px 20px; text-align: center; }
+        .header h1 { font-size: 2em; margin-bottom: 8px; }
+        .header p { color: #94a3b8; }
+        .content { max-width: 720px; margin: 50px auto; padding: 0 20px 60px; }
+        h2 { font-size: 1.3em; margin: 36px 0 12px; color: #111; }
+        p { color: #444; margin-bottom: 16px; }
+        ul { color: #444; margin: 0 0 16px 24px; }
+        li { margin-bottom: 8px; }
+        a { color: #3182f6; }
+        .contact-box { background: #f8f9fa; border-left: 4px solid #3182f6; padding: 22px 26px; border-radius: 0 12px 12px 0; margin: 24px 0; }
+        .contact-box h3 { font-size: 1.1em; margin-bottom: 8px; color: #111; }
+        footer { text-align: center; padding: 30px; color: #999; font-size: 0.9em; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Pattern — Support</h1>
+        <p>Personal Pattern AI for iPhone</p>
+    </div>
+
+    <div class="content">
+        <div class="contact-box">
+            <h3>Need help?</h3>
+            <p>Email <a href="mailto:mergisi@gmail.com">mergisi@gmail.com</a>. I read every message and reply within 48 hours.</p>
+        </div>
+
+        <h2>About Pattern</h2>
+        <p>Pattern is an on-device personal pattern assistant. It reads your sleep, heart-rate variability (HRV), heart rate, steps, workouts, and calendar from Apple Health and EventKit, and uses an on-device language model to surface daily insights and weekly patterns. Nothing is sent to any server — everything stays on your iPhone.</p>
+
+        <h2>Common questions</h2>
+
+        <h3>How do I connect my Google or Outlook calendar?</h3>
+        <p>Open iPhone Settings → Calendar → Accounts → Add Account, then add Google, Microsoft Exchange, or any CalDAV account. The events flow into Pattern automatically.</p>
+
+        <h3>Where are my Deep Work sessions stored?</h3>
+        <p>Deep Work sessions, reflections, and daily briefs are saved as markdown files inside the app's Documents folder. Open the iOS Files app → On My iPhone → Pattern → personal-agent to read or back them up.</p>
+
+        <h3>The daily brief is generic. How do I make it specific?</h3>
+        <p>The brief writes from your actual data. The more sessions you tag (Deep / Shallow / Interrupted) and the more days you let Pattern read your HRV and calendar, the more specific the pattern it surfaces becomes. Most users see noticeably sharper briefs after 7-10 days of use.</p>
+
+        <h3>Does Pattern work without an Apple Watch?</h3>
+        <p>Yes, but you'll see fewer insights. HRV and resting heart rate require Apple Watch (or another HealthKit-compatible wearable). Calendar, sleep, steps, and Deep Work all work without one.</p>
+
+        <h3>Which language models can I use?</h3>
+        <p>Two options:</p>
+        <ul>
+            <li><strong>Apple Foundation Models</strong> (iOS 26+, Apple Intelligence-capable iPhones). Runs directly via Apple's system framework — no download needed.</li>
+            <li><strong>Open-source GGUF models</strong> downloaded from HuggingFace (Llama, Gemma, Qwen, etc.). Pick a model in Settings → Choose model.</li>
+        </ul>
+
+        <h3>How do I delete my data?</h3>
+        <p>Either delete files individually from the Files app, or uninstall Pattern from iPhone (Settings → General → iPhone Storage → Pattern → Delete App). Because Pattern stores nothing on any server, that's all you need to do.</p>
+
+        <h3>The app crashed / something is broken.</h3>
+        <p>Please email <a href="mailto:mergisi@gmail.com">mergisi@gmail.com</a> with:</p>
+        <ul>
+            <li>iPhone model and iOS version (Settings → General → About)</li>
+            <li>Pattern version (Pattern → Settings → bottom)</li>
+            <li>What you were doing when it happened</li>
+            <li>A screenshot if relevant</li>
+        </ul>
+
+        <h2>Privacy</h2>
+        <p>Pattern's privacy policy lives at <a href="privacy.html">mergisi.github.io/pattern-app/privacy.html</a>. Short version: no account, no server, no data collection.</p>
+    </div>
+
+    <footer>
+        Pattern — Personal Pattern AI · © 2026 Mustafa Ergisi ·
+        <a href="privacy.html">Privacy</a>
+    </footer>
+</body>
+</html>
